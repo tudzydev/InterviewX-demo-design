@@ -61,7 +61,7 @@ export default function HomePage() {
             {icon("go")}
           </button>
         </div>
-        {/* <InterviewList recent /> */}
+        <InterviewList recent />
       </section>
     </>
   );
